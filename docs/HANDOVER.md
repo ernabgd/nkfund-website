@@ -15,7 +15,7 @@ One page: what runs where, what it costs, who holds which login, and what to che
 | **Domain** `nkfund.world` | Now **GoDaddy** → moving to **Cloudflare Registrar** | The address | €80.49/yr at GoDaddy → about **US$32/yr** at Cloudflare. [DOMAIN_TRANSFER.md](DOMAIN_TRANSFER.md) |
 | **DNS** (the domain's address book) | Now **GoDaddy** → **Cloudflare** (free plan) | Points the website to GitHub and the email to Zoho | Free |
 | **Email** `hello@nkfund.world` | Now **Microsoft 365 via GoDaddy** → **Zoho Mail** | Fund mailbox; also the login email for most accounts | €23.97/quarter → **US$12/yr** (Mail Lite) or free. [EMAIL_ZOHO.md](EMAIL_ZOHO.md) |
-| **Old website** | **Wix** | No longer serves nkfund.world (switched 9 Nov 2026). Plan still active until cancelled | €60/month → €0 once cancelled. [GO-LIVE.md](GO-LIVE.md) step 6 |
+| **Old website** | **Wix** | Retired. Boost plan cancelled 9 Nov 2026 (auto-renew off, no further charges); all Wix sites moved to Wix's Trash; closing the Wix account itself is the owner's last step | €60/month → **€0** |
 | **Archive of the old website** | Text: repository folder **`docs/archive/wix-2026-10/`**. Photos and videos (242 MB zip): GitHub → Releases → **`wix-archive-2026-10`** (uploaded in [GO-LIVE.md](GO-LIVE.md) step 6) | Everything the Wix site contained, in case it is ever needed again | Free |
 
 **Settings that switch the site between "preview" and "real":** the custom domain in Settings → Pages decides it automatically (preview under `/nkfund-website/` = hidden from Google; nkfund.world = public). The repository variable **`SITE_URL`** (`https://nkfund.world` once live) sets the address used in search-engine and social-media links. **`PATH_PREFIX`** and **`PREVIEW`** variables can override the automatic choice but are normally not set. All are under Settings → Secrets and variables → Actions → Variables.
@@ -27,7 +27,7 @@ One page: what runs where, what it costs, who holds which login, and what to che
 | ~~by ~4 Nov 2026~~ | Website go-live | **Done 9 Nov 2026.** GitHub Pages, HTTPS certificate approved (renews automatically). |
 | **by ~22 Nov 2026** | Email to Zoho (leaves a week on Zoho before Microsoft renews) | [EMAIL_ZOHO.md](EMAIL_ZOHO.md) |
 | **by 15 Nov 2026** at the latest | Start the domain transfer | [DOMAIN_TRANSFER.md](DOMAIN_TRANSFER.md) |
-| **before 18 Nov 2026** | Wix plan renews (€60) | **Cancel** after the new site has been live for a few days. Export form submissions first. |
+| ~~before 18 Nov 2026~~ | Wix plan renewal (€60) | **Done 9 Nov 2026:** plan cancelled, no further charges. Old form messages not exported (owner's decision). |
 | **28 Nov 2026** | Safety check | Is the domain at Cloudflare? If not, renew at GoDaddy. |
 | **before 2 Dec 2026** | Microsoft 365 renews (€23.97) | **Cancel** after a week on Zoho, with a backup saved |
 | **3 Dec 2026** | GoDaddy domain renewal (€80.49) | Avoided by the transfer |

@@ -1,6 +1,6 @@
 # Go live: point nkfund.world at the new website
 
-> **Status: done on 9 November 2026.** Steps 0 and 2–5 are complete: nkfund.world and www.nkfund.world serve the new site over HTTPS, HTTPS is enforced, email records unchanged. The pre-switch DNS was saved for rollback. **Still to do: Step 1** (optional domain verification) and **Step 6** (close down Wix before 18 November). Note: the certificate did not arrive by itself within an hour; removing and re-adding the custom domain (see "What can go wrong") issued it immediately.
+> **Status: done on 9 November 2026.** Steps 0 and 2–5 are complete: nkfund.world and www.nkfund.world serve the new site over HTTPS, HTTPS is enforced, email records unchanged. The pre-switch DNS was saved for rollback. **Step 6 done the same day:** Wix plan cancelled (no further charges) and all Wix sites moved to Wix's Trash; the owner chose not to export the old form messages. **Still to do:** Step 1 (optional domain verification) and closing the Wix account itself (owner enters the Wix password). Note: the certificate did not arrive by itself within an hour; removing and re-adding the custom domain (see "What can go wrong") issued it immediately.
 
 This guide moves **nkfund.world** from the old Wix site to the new site on GitHub Pages (repository `ernabgd/nkfund-website`). **Email is not touched.** Every email record stays as it is.
 
