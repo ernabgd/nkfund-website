@@ -36,7 +36,7 @@
 ## Part A: preparation at GoDaddy (15 minutes)
 
 1. GoDaddy → **Domain Portfolio → nkfund.world**. Check:
-   - **Expiry date:** 3 Dec 2026.
+   - **Expiry date:** 2 Dec 2026, 19:07 UTC (GoDaddy charges the auto-renewal around 3 Dec).
    - **Status:** active, not expired.
    - **Registered more than 60 days ago:** yes, since 2022.
 2. Note the **registrant contact** (name / organisation / email) **exactly as shown**. You'll enter the same details at Cloudflare.
